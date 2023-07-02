@@ -1,5 +1,3 @@
-# HowTo
-
 ## Description
 
 HowTo is a platform where users can browse howTos. <br/> They can also share their knowledge and make money.
